@@ -46,5 +46,5 @@ O projeto está organizado em módulos para facilitar:
 
 📌 Configurar variáveis de ambiente
 * Crie um arquivo .env na raiz com o seguinte conteúdo:
-OPENAI_API_KEY=sua_chave_openai_aqui
-GEMINI_API_KEY=sua_chave_gemini_aqui
+* OPENAI_API_KEY=sua_chave_openai_aqui
+* GEMINI_API_KEY=sua_chave_gemini_aqui
