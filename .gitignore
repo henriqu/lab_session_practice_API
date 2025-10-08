@@ -1,0 +1,11 @@
+.env
+.idea
+config/__pycache__/
+projeto_gemini/__pycache__/
+projeto_gemini/clients/__pycache__/
+projeto_openai/__pycache__/
+projeto_openai/clients/__pycache__/
+projeto_gemini/docs*
+projeto_gemini/respostas*
+projeto_openai/docs*
+projeto_openai/respostas*
